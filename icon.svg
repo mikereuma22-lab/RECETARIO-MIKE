@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <!-- Fondo blanco sólido para compatibilidad total con Android (maskable), Windows, macOS e iOS -->
+  <rect width="512" height="512" fill="#ffffff" />
+
+  <!-- Logotipo oficial de Reumatología centrado dentro de la zona segura circular (80%) -->
+  <g transform="translate(102, 115) scale(1.28)">
+    <!-- Red molecular de citocinas (conectores teal) -->
+    <g stroke="#2e8c91" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Conexiones superiores -->
+      <line x1="120" y1="15" x2="50" y2="44" />
+      <line x1="120" y1="15" x2="96" y2="44" />
+      <line x1="120" y1="15" x2="144" y2="44" />
+      <line x1="120" y1="15" x2="190" y2="47" />
+      <!-- Red izquierda -->
+      <line x1="50" y1="44" x2="34" y2="85" />
+      <line x1="50" y1="44" x2="64" y2="71" />
+      <line x1="50" y1="44" x2="83" y2="57" />
+      <line x1="34" y1="85" x2="64" y2="71" />
+      <line x1="34" y1="85" x2="52" y2="122" />
+      <line x1="64" y1="71" x2="52" y2="122" />
+      <line x1="64" y1="71" x2="97" y2="96" />
+      <line x1="64" y1="71" x2="93" y2="55" />
+      <line x1="52" y1="122" x2="97" y2="96" />
+      <line x1="97" y1="96" x2="105" y2="126" />
+      <line x1="97" y1="96" x2="110" y2="78" />
+      <!-- Red derecha -->
+      <line x1="190" y1="47" x2="174" y2="72" />
+      <line x1="190" y1="47" x2="206" y2="86" />
+      <line x1="190" y1="47" x2="160" y2="54" />
+      <line x1="174" y1="72" x2="206" y2="86" />
+      <line x1="174" y1="72" x2="164" y2="98" />
+      <line x1="206" y1="86" x2="164" y2="98" />
+      <line x1="206" y1="86" x2="188" y2="118" />
+      <line x1="164" y1="98" x2="140" y2="96" />
+      <line x1="164" y1="98" x2="150" y2="124" />
+    </g>
+
+    <!-- Halo blanco para despegar el anticuerpo IgG de la red posterior -->
+    <g fill="#ffffff" stroke="#ffffff" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M106 125 L106 64 L74 20 C76 14.5 80.5 11.5 85.5 11 L115.5 54 L115.5 126 C113 129.5 108 129.5 106 125 Z" />
+      <path d="M99.5 66 L68.5 24 C65.5 23.5 61.5 26 60 29.5 L90.5 70 C93 72.5 97.5 70.5 99.5 66 Z" />
+      <path d="M134 125 L134 64 L166 20 C164 14.5 159.5 11.5 154.5 11 L124.5 54 L124.5 126 C127 129.5 132 129.5 134 125 Z" />
+      <path d="M140.5 66 L171.5 24 C174.5 23.5 178.5 26 180 29.5 L149.5 70 C147 72.5 142.5 70.5 140.5 66 Z" />
+    </g>
+
+    <!-- Anticuerpo IgG central (en forma de Y simétrica, teal) -->
+    <g fill="#2e8c91">
+      <path d="M106 125 L106 64 L74 20 C76 14.5 80.5 11.5 85.5 11 L115.5 54 L115.5 126 C113 129.5 108 129.5 106 125 Z" />
+      <path d="M99.5 66 L68.5 24 C65.5 23.5 61.5 26 60 29.5 L90.5 70 C93 72.5 97.5 70.5 99.5 66 Z" />
+      <path d="M134 125 L134 64 L166 20 C164 14.5 159.5 11.5 154.5 11 L124.5 54 L124.5 126 C127 129.5 132 129.5 134 125 Z" />
+      <path d="M140.5 66 L171.5 24 C174.5 23.5 178.5 26 180 29.5 L149.5 70 C147 72.5 142.5 70.5 140.5 66 Z" />
+    </g>
+
+    <!-- 10 nodos de la red inmunológica (azul marino) -->
+    <g fill="#013c60">
+      <circle cx="120" cy="15" r="7.2" />
+      <circle cx="50" cy="44" r="7.2" />
+      <circle cx="34" cy="85" r="7.2" />
+      <circle cx="64" cy="71" r="7.2" />
+      <circle cx="97" cy="96" r="7.2" />
+      <circle cx="52" cy="122" r="7.2" />
+      <circle cx="190" cy="47" r="7.2" />
+      <circle cx="174" cy="72" r="7.2" />
+      <circle cx="206" cy="86" r="7.2" />
+      <circle cx="164" cy="98" r="7.2" />
+    </g>
+
+    <!-- Dedos posteriores curvados con separación blanca -->
+    <path d="M128 158 C142 151, 155 140, 163 125 C166 119, 175 119, 176 126 C177 135, 165 151, 148 164 Z" fill="#013c60" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M146 162 C164 153, 179 138, 190 121 C194 115, 203 115, 203 123 C203 133, 190 153, 168 169 Z" fill="#013c60" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+
+    <!-- Silueta principal de muñeca, palma, pulgar y dedo frontal -->
+    <path d="M8 158 C16 153, 25 145, 35 139 C47 131, 61 131, 80 137 C96 141, 115 141, 136 141 C147 141, 155 143, 155 150 C155 157, 142 162, 125 162 C116 162, 111 164, 114 168 C123 171, 142 169, 159 164 C178 157, 197 142, 213 122 C218 116, 227 116, 227 124 C227 131, 218 146, 206 162 C190 183, 164 198, 131 205 C97 211, 59 206, 26 212 Z" fill="#013c60" />
+
+    <!-- Estructura ósea estilizada (carpianos, metacarpianos y falanges) -->
+    <g fill="#ffffff">
+      <path d="M62 176 C60 168, 67 162, 76 164 C85 166, 91 174, 102 178 C113 182, 122 177, 129 178 C134 179, 136 187, 130 191 C121 196, 108 194, 94 191 C80 188, 65 186, 62 176 Z" />
+      <path d="M140 182 C139 176, 143 173, 150 173 C157 173, 164 170, 169 166 C175 163, 179 167, 178 172 C176 179, 165 184, 152 188 C144 190, 140 187, 140 182 Z" />
+      <path d="M181 166 C179 161, 182 157, 187 154 C192 151, 196 146, 201 142 C205 140, 209 143, 208 148 C206 154, 198 163, 190 168 C186 170, 182 169, 181 166 Z" />
+      <path d="M210 140 C209 136, 211 132, 214 128 C218 124, 222 123, 223 127 C224 131, 221 138, 217 143 C213 145, 211 143, 210 140 Z" />
+    </g>
+  </g>
+</svg>
